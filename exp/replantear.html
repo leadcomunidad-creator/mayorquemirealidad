@@ -1257,4 +1257,31 @@ document.getElementById('mg-t-x').addEventListener('click',function(){run=false;
 var pb=document.getElementById('mg-print');if(pb)pb.addEventListener('click',function(){document.body.classList.add('me-imprimiendo');window.print();document.body.classList.remove('me-imprimiendo')});
 window.addEventListener('hashchange',function(){var h=location.hash.slice(1),b=h&&document.querySelector('.sb-item[data-doc="'+h+'"]');if(b&&!b.classList.contains('activo'))b.click()});
 })();
-</script></body></html>
+</script><style id="mrv-exp-gate-css">
+#mes.mx-locked>*:not(.mx-gate){display:none!important}
+.mx-gate{display:none}
+#mes.mx-locked>.mx-gate{display:flex;min-height:72vh;align-items:center;justify-content:center;padding:40px 20px}
+.mx-card{width:100%;max-width:380px;text-align:center;background:#0C1534;border:1px solid rgba(184,200,255,.16);border-radius:18px;padding:34px 28px;color:#E9EEFB;font-family:'DM Sans',system-ui,sans-serif;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.mx-ico{width:54px;height:54px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(240,196,154,.12);color:#F0C49A}
+.mx-ico svg{width:24px;height:24px}
+.mx-k{font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#F0C49A}
+.mx-card h2{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:1.7rem;line-height:1.1;margin:10px 0 20px;color:#fff}
+.mx-card form{display:flex;flex-direction:column;gap:10px}
+.mx-card input{font:inherit;font-size:1rem;text-align:center;padding:12px 14px;border-radius:12px;border:1px solid rgba(184,200,255,.22);background:#060C22;color:#fff;outline:none}
+.mx-card input:focus{border-color:#F0C49A}
+.mx-card button{font:inherit;font-weight:700;padding:12px 14px;border-radius:12px;border:0;background:linear-gradient(90deg,#C8186E,#E2449A);color:#fff;cursor:pointer}
+.mx-err{min-height:1.2em;font-size:.82rem;color:#F7A3C6}
+.mx-n{margin-top:16px;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#8592B8}
+.mx-card.shake{animation:mxs .4s}
+@keyframes mxs{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+</style>
+<script id="mrv-exp-gate-js">
+(function(){var s=document.getElementById('mes');if(!s)return;var KEY='mrv-mesa-exp',ok=false;try{ok=sessionStorage.getItem(KEY)==='open'}catch(e){}
+ if(ok)return;s.classList.add('mx-locked');var g=document.createElement('div');g.className='mx-gate';
+ g.innerHTML='<div class="mx-card" id="mx-card"><div class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="mx-k">Acceso restringido</div><h2>Guía para Líderes<br>de La Mesa</h2><form autocomplete="off"><input type="password" placeholder="Contraseña" inputmode="numeric" autocomplete="off" aria-label="Contraseña"><button type="submit">Entrar</button><div class="mx-err"></div></form><div class="mx-n">LHSCOL · Temporada 2026</div></div>';
+ s.insertBefore(g,s.firstChild);var f=g.querySelector('form'),i=g.querySelector('input');
+ f.addEventListener('submit',function(ev){ev.preventDefault();if(i.value.trim()==='2026'){try{sessionStorage.setItem(KEY,'open')}catch(e){}s.classList.remove('mx-locked');g.remove();window.dispatchEvent(new Event('resize'))}
+  else{g.querySelector('.mx-err').textContent='Contraseña incorrecta. Consulta con tu coordinador de HS.';var c=document.getElementById('mx-card');c.classList.remove('shake');void c.offsetWidth;c.classList.add('shake');i.value='';i.focus()}});
+})();
+</script>
+</body></html>

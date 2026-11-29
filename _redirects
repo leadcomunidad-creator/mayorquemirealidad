@@ -22,6 +22,9 @@
 # Expediente no listado de F3 MSG5 (acceso directo por enlace)
 /exp/replantear  /exp/replantear.html  200
 
+# Expediente no listado de F3 MSG6 (acceso directo por enlace)
+/exp/recuperar  /exp/recuperar.html  200
+
 # Pretty URLs for blog pages
 /Blog/mayorquemirealidad        /blogs/10-mrv-f1-msg1-mayor-que-mi-realidad-blg.html        200
 /Blog/arquitectosdelaverdad     /blogs/10-mrv-f1-msg2-arquitectos-de-la-verdad-blg.html     200
@@ -153,6 +156,14 @@
 /mesa/reentrenar                 /mesa/12-mrv-f3-msg4-reentrenar-mes.html                          200
 /Mesa/replantear                 /mesa/12-mrv-f3-msg5-replantear-mes.html                          200
 /mesa/replantear                 /mesa/12-mrv-f3-msg5-replantear-mes.html                          200
+
+# F3 MSG6 · Recuperar
+/Blog/recuperar                  /blogs/10-mrv-f3-msg6-recuperar-blg.html                          200
+/blog/recuperar                  /blogs/10-mrv-f3-msg6-recuperar-blg.html                          200
+/Info/recuperar                  /infografias/13-mrv-f3-msg6-recuperar-inf.html                    200
+/info/recuperar                  /infografias/13-mrv-f3-msg6-recuperar-inf.html                    200
+/Mesa/recuperar                  /mesa/12-mrv-f3-msg6-recuperar-mes.html                           200
+/mesa/recuperar                  /mesa/12-mrv-f3-msg6-recuperar-mes.html                           200
 
 # La Sala EP01 — Crucemos al Otro Lado
 /Blog/crucemosalotrolado         /blogs/10-lasala-f1-ep01-crucemos-al-otro-lado-blg.html             200
