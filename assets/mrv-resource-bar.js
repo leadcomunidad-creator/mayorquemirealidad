@@ -48,7 +48,8 @@
           ['msg-f3-3b','Antes de la Caída'],
           ['msg-f3-4','Reentrenar'],
           ['msg-f3-5','Replantear'],
-          ['msg-f3-6','Recuperar',{recent:true}]
+          ['msg-f3-6','Recuperar'],
+          ['msg-f3-7','Mayor que mi realidad',{recent:true}]
         ]
       }
     ]
@@ -143,7 +144,8 @@
     antesdelacaida: { video:'https://youtu.be/rakzOxr7Zfg', blog:'/Blog/antesdelacaida', info:'/Info/antesdelacaida', mesa:'/Mesa/antesdelacaida' },
     reentrenar: { video:'https://youtu.be/rzG-oyj9m1M?si=d0bsgi4jwZ1KOcZ8', blog:'/Blog/reentrenar', info:'/Info/reentrenar', mesa:'/Mesa/reentrenar' },
     replantear: { blog:'/Blog/replantear', info:'/Info/replantear', mesa:'/Mesa/replantear' },
-    recuperar: { blog:'/Blog/recuperar', info:'/Info/recuperar', mesa:'/Mesa/recuperar' }
+    recuperar: { blog:'/Blog/recuperar', info:'/Info/recuperar', mesa:'/Mesa/recuperar' },
+    cierre: { blog:'/Blog/cierre', info:'/Info/cierre', mesa:'/Mesa/cierre' }
   };
 
   const item = catalog[slug] || {};
@@ -193,6 +195,9 @@
   localFiles.info.recuperar = '/infografias/13-mrv-f3-msg6-recuperar-inf.html';
   localFiles.blog.recuperar = '/blogs/10-mrv-f3-msg6-recuperar-blg.html';
   localFiles.mesa.recuperar = '/mesa/12-mrv-f3-msg6-recuperar-mes.html';
+  localFiles.info.cierre = '/infografias/13-mrv-f3-msg7-cierre-inf.html';
+  localFiles.blog.cierre = '/blogs/10-mrv-f3-msg7-cierre-blg.html';
+  localFiles.mesa.cierre = '/mesa/12-mrv-f3-msg7-cierre-mes.html';
 
   const icons = {
     home:'<path d="M3 9.5 12 3l9 6.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
