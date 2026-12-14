@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mrv-shell-v2-20261206';
+const CACHE_NAME = 'mrv-shell-v2-20261213';
 const APP_SHELL = [
   '/',
   '/index.html',
